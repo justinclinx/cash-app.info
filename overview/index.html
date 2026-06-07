@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cash App Partnership Program</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:#0a0a0a;
+    color:white;
+    overflow-x:hidden;
+}
+
+body::before{
+    content:'';
+    position:fixed;
+    width:700px;
+    height:700px;
+    background:radial-gradient(circle,#00d54b40,transparent 70%);
+    top:-300px;
+    right:-200px;
+    z-index:-1;
+    animation:floatGlow 8s ease-in-out infinite;
+}
+
+@keyframes floatGlow{
+    50%{
+        transform:translateY(40px);
+    }
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 8%;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:800;
+    color:#00d54b;
+}
+
+nav ul{
+    display:flex;
+    gap:40px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    opacity:.85;
+}
+
+.cta-btn{
+    background:#00d54b;
+    color:black;
+    padding:14px 25px;
+    border-radius:50px;
+    font-weight:700;
+    text-decoration:none;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:80px 8%;
+    gap:60px;
+}
+
+.hero-left{
+    flex:1;
+}
+
+.hero-left h1{
+    font-size:72px;
+    line-height:1.05;
+    margin-bottom:25px;
+}
+
+.hero-left span{
+    color:#00d54b;
+}
+
+.hero-left p{
+    font-size:20px;
+    opacity:.8;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+}
+
+.primary-btn{
+    background:#00d54b;
+    color:black;
+    padding:18px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:700;
+}
+
+.secondary-btn{
+    border:1px solid rgba(255,255,255,.2);
+    padding:18px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    color:white;
+}
+
+.hero-right{
+    flex:1;
+    position:relative;
+}
+
+.video-card{
+    background:rgba(255,255,255,.04);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:30px;
+    overflow:hidden;
+    box-shadow:0 0 50px rgba(0,213,75,.15);
+}
+
+.video-card iframe{
+    width:100%;
+    height:420px;
+    border:none;
+}
+
+.floating-card{
+    position:absolute;
+    background:rgba(255,255,255,.06);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.08);
+    padding:20px;
+    border-radius:20px;
+    animation:float 5s ease-in-out infinite;
+}
+
+.card-1{
+    top:-30px;
+    left:-50px;
+}
+
+.card-2{
+    bottom:-20px;
+    right:-40px;
+    animation-delay:2s;
+}
+
+@keyframes float{
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    padding:80px 8%;
+}
+
+.stat{
+    background:#111;
+    border:1px solid rgba(255,255,255,.05);
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+}
+
+.stat h2{
+    color:#00d54b;
+    font-size:40px;
+}
+
+.stat p{
+    opacity:.7;
+    margin-top:10px;
+}
+
+.section-title{
+    text-align:center;
+    font-size:54px;
+    margin-bottom:70px;
+}
+
+.features{
+    padding:120px 8%;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.feature-card{
+    background:#111;
+    border:1px solid rgba(255,255,255,.06);
+    border-radius:25px;
+    padding:40px;
+    transition:.4s;
+}
+
+.feature-card:hover{
+    transform:translateY(-10px);
+    border-color:#00d54b;
+}
+
+.feature-card h3{
+    margin-bottom:15px;
+}
+
+.feature-card p{
+    opacity:.75;
+    line-height:1.7;
+}
+
+.testimonials{
+    padding:120px 8%;
+}
+
+.testimonial-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.testimonial{
+    background:#111;
+    padding:35px;
+    border-radius:25px;
+}
+
+.quote{
+    font-size:18px;
+    line-height:1.8;
+    opacity:.9;
+}
+
+.author{
+    margin-top:25px;
+    color:#00d54b;
+    font-weight:600;
+}
+
+.cta-section{
+    padding:140px 8%;
+    text-align:center;
+}
+
+.cta-section h2{
+    font-size:64px;
+    margin-bottom:20px;
+}
+
+.cta-section p{
+    opacity:.8;
+    margin-bottom:40px;
+    font-size:20px;
+}
+
+footer{
+    padding:40px;
+    text-align:center;
+    border-top:1px solid rgba(255,255,255,.05);
+    opacity:.6;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Cash App</div>
+
+    <ul>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Partners</a></li>
+        <li><a href="#">Security</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <a href="#" class="cta-btn">Apply Now</a>
+</nav>
+
+<section class="hero">
+
+<div class="hero-left">
+    <h1>
+        Powering Modern
+        <span>Partnerships</span>
+        At Scale
+    </h1>
+
+    <p>
+        Join thousands of creators, agencies, affiliates, and
+        enterprise brands using our infrastructure to manage
+        campaigns, rewards, payments, and growth.
+    </p>
+
+    <div class="hero-buttons">
+        <a href="#" class="primary-btn">Become A Partner</a>
+        <a href="#" class="secondary-btn">Watch Demo</a>
+    </div>
+</div>
+
+<div class="hero-right">
+
+    <div class="floating-card card-1">
+        💸 Instant Rewards
+    </div>
+
+    <div class="video-card">
+        <iframe
+        src="https://www.youtube.com/embed/jNQXAC9IVRw">
+        </iframe>
+    </div>
+
+    <div class="floating-card card-2">
+        📈 Real-Time Analytics
+    </div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+    <h2>$250M+</h2>
+    <p>Partner Transactions</p>
+</div>
+
+<div class="stat">
+    <h2>150K+</h2>
+    <p>Active Partners</p>
+</div>
+
+<div class="stat">
+    <h2>98%</h2>
+    <p>Satisfaction Rate</p>
+</div>
+
+<div class="stat">
+    <h2>45+</h2>
+    <p>Countries Supported</p>
+</div>
+
+</section>
+
+<section class="features">
+
+<h2 class="section-title">
+Built For Growth
+</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+    <h3>Global Payments</h3>
+    <p>
+        Fast and secure payouts across multiple countries.
+    </p>
+</div>
+
+<div class="feature-card">
+    <h3>Campaign Tracking</h3>
+    <p>
+        Monitor performance and partner engagement in real time.
+    </p>
+</div>
+
+<div class="feature-card">
+    <h3>Fraud Prevention</h3>
+    <p>
+        Advanced monitoring and intelligent security controls.
+    </p>
+</div>
+
+<div class="feature-card">
+    <h3>Partner Dashboard</h3>
+    <p>
+        Powerful tools designed for modern creators and agencies.
+    </p>
+</div>
+
+</div>
+
+</section>
+
+<section class="testimonials">
+
+<h2 class="section-title">
+Trusted By Partners
+</h2>
+
+<div class="testimonial-grid">
+
+<div class="testimonial">
+    <div class="quote">
+        “The onboarding experience was seamless and our payouts
+        became dramatically faster.”
+    </div>
+    <div class="author">
+        Sarah M. — Partnership Director
+    </div>
+</div>
+
+<div class="testimonial">
+    <div class="quote">
+        “The analytics dashboard gives us complete visibility
+        into campaign performance.”
+    </div>
+    <div class="author">
+        David R. — Agency Founder
+    </div>
+</div>
+
+<div class="testimonial">
+    <div class="quote">
+        “A modern infrastructure that scales with our growth.”
+    </div>
+    <div class="author">
+        Emma K. — Creator Network Lead
+    </div>
+</div>
+
+</div>
+
+</section>
+
+<section class="cta-section">
+
+<h2>
+Ready To Partner?
+</h2>
+
+<p>
+Scale your creator and affiliate programs with confidence.
+</p>
+
+<a href="#" class="primary-btn">
+Get Started Today
+</a>
+
+</section>
+
+<footer>
+© 2026 Cash App. All Rights Reserved.
+</footer>
+
+</body>
+</html>
