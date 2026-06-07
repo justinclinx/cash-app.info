@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bellami Hair</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #000000, #1a1a1a);
+            font-family: 'Arial', sans-serif;
+            color: white;
+        }
+
+        .container {
+            text-align: center;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        .logo {
+            width: 180px;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        .brand-name {
+            font-size: 48px;
+            letter-spacing: 4px;
+            font-weight: 300;
+            text-transform: uppercase;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Replace the src link with your preferred Bellami logo image -->
+    <img src="data:image/png;base64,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" alt="" class="logo">
+    
+    <div class="brand-name">CASH APP</div>
+</div>
+
+</body>
+</html>
